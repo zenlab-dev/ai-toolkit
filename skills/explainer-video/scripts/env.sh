@@ -1,0 +1,8 @@
+# Shared paths. Source this; do not run it.
+export EXPLAINER_HOME="${EXPLAINER_HOME:-$HOME/.local/share/explainer-video}"
+export HF_HOME="$EXPLAINER_HOME/hf" HF_HUB_DISABLE_TELEMETRY=1
+export UV_CACHE_DIR="$EXPLAINER_HOME/uv-cache" UV_PYTHON_INSTALL_DIR="$EXPLAINER_HOME/uv-python"
+export HYPERFRAMES_CACHE_DIR="$EXPLAINER_HOME/hyperframes" HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1
+export HYPERFRAMES_SKIP_SKILLS=1 HYPERFRAMES_NO_UPDATE_CHECK=1
+HYPERFRAMES="$EXPLAINER_HOME/node_modules/.bin/hyperframes"
+PY="$EXPLAINER_HOME/env/bin/python"

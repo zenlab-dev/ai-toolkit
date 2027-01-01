@@ -1,0 +1,16 @@
+{
+  "title": "一杯咖啡，钱花在哪儿？", "series": "示例 · 一杯咖啡", "disclaimer": "数字为虚构，仅作演示",
+  "theme": "tide", "voice": { "name": "storyteller" }, "mascot": "assets/cup.svg",
+  "scenes": [
+    { "id": "cover", "layout": "cover", "chapter": "开头", "kicker": "示例视频", "title": ["一杯咖啡，", "钱花在*哪儿*？"], "sub": "所有数字都是虚构的",
+      "narration": ["一杯咖啡，钱花在哪儿？"] },
+    { "id": "shops", "layout": "table", "chapter": "对比", "heading": "两家店，放在一起看", "cols": ["街角店", "商场店"],
+      "rows": [{ "label": "一杯卖多少", "cells": ["18 元", "32 元"], "beat": 1 }, { "label": "一天卖多少杯", "cells": ["300 杯", "210 杯"], "beat": 2 }, { "label": "一杯赚多少", "cells": ["3.0 元", "2.4 元"], "beat": 3, "tone": "hot" }],
+      "note": "虚构数据", "narration": ["先看两家店。", { "say": "街角店卖十八块，商场店卖三十二块。", "show": "街角店卖 18 元，商场店卖 32 元。" }, { "say": "街角店一天三百杯，商场店二百一十杯。", "show": "街角店一天 300 杯，商场店 210 杯。" }, "可一杯赚到的钱，反而是便宜的那家多。"] },
+    { "id": "cost", "layout": "bridge", "chapter": "成本", "heading": "18 元，最后*剩下 3 元*", 
+      "items": [{ "label": "售价", "value": 18, "display": "18", "total": true, "beat": 0 }, { "label": "原料", "value": -5, "display": "−5", "beat": 1 }, { "label": "房租", "value": -4, "display": "−4", "beat": 2 }, { "label": "人工", "value": -6, "display": "−6", "tone": "hot", "beat": 3 }, { "label": "剩下", "value": 3, "display": "3", "total": true, "beat": 4 }],
+      "note": "元 / 杯，虚构数据", "narration": ["街角店的十八块，是这样花掉的。", "原料，五块。", "房租，四块。", "人工最多，六块。", "最后剩下三块。"] },
+    { "id": "end", "layout": "cover", "chapter": "结尾", "kicker": "示例视频", "title": ["你常喝", "*哪一家*？"], "sub": "AI 配音 · 数字为虚构",
+      "narration": ["你常喝哪一家？"] }
+  ]
+}

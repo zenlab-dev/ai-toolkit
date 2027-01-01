@@ -1,0 +1,8 @@
+# what make.sh writes into an example
+examples/*/.hyperframes/
+examples/*/audio/
+examples/*/lib/
+examples/*/out/
+examples/*/review/
+examples/*/*.html
+examples/*/timing.json
