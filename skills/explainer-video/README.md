@@ -46,4 +46,4 @@ It uses no sound effects, stock footage or AI-made pictures, and no online servi
 
 ## Licences
 
-HyperFrames and Qwen3-TTS are Apache 2.0, mlx-audio is MIT, and the fonts Noto Sans SC and Archivo are under the Open Font License. GSAP has its own free licence: https://gsap.com/standard-license. Setup downloads them; none are in this folder. The three voices in `voices/` were generated from written descriptions.
+This skill is under the MIT licence of its repo. HyperFrames and Qwen3-TTS are Apache 2.0, mlx-audio is MIT, and the fonts Noto Sans SC and Archivo are under the Open Font License. GSAP has its own free licence: https://gsap.com/standard-license. Setup downloads them; none are in this folder. The three voices in `voices/` were generated from written descriptions.
